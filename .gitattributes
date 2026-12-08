@@ -1,0 +1,2 @@
+# Language bar reflects the Rust backend; the web UI is left out of the stats.
+ui/** linguist-detectable=false
